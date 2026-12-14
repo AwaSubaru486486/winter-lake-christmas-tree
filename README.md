@@ -1,12 +1,14 @@
 # 湖心圣诞树 · Winter Lake
 
+**[直接下载圣诞树 · index.html（约 16 MB）](https://github.com/AwaSubaru486486/winter-lake-christmas-tree/releases/download/v1.0.0/index.html)**
+
 一张可以离线打开的互动圣诞贺卡。输入昵称，等手写祝福浮现，沿着湖岸转一圈，再点亮树顶的星星。
 
 ![极光下的湖心圣诞树与湖面倒影，示例昵称为 Winter](preview.jpg)
 
 ## 打开贺卡
 
-[下载单文件 HTML](https://github.com/AwaSubaru486486/winter-lake-christmas-tree/raw/refs/heads/main/index.html) 后，用 Edge 或 Chrome 打开。如果浏览器直接显示源码，请右键下载链接并选择“链接另存为”，保留 `.html` 扩展名。
+下载上方的单个 HTML 文件，用 Edge 或 Chrome 打开即可。无需下载整个仓库。
 
 字体、模型、贴图和脚本都在 `index.html` 里，无需安装依赖或启动服务器。支持 WebGL 的设备会显示三维场景，无法启用 WebGL 时会显示简化的二维贺卡。
 
